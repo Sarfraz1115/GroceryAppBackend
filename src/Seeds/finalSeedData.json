@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Soap",
+    "category": "General Store",
+    "imageUrl": "https://res.cloudinary.com/dj54dzzz6/image/upload/v1753769852/GroceryItems/rsfl2jy0l2h9ymxce0kz.webp",
+    "units": [
+      "1 piece",
+      "3 pieces"
+    ],
+    "defaultPrice": {
+      "1 piece": 30,
+      "3 pieces": 85
+    },
+    "available": true
+  },
+  {
+    "name": "Toothpaste",
+    "category": "General Store",
+    "imageUrl": "https://res.cloudinary.com/dj54dzzz6/image/upload/v1753769855/GroceryItems/psfdbap5ab5iafgfgslg.jpg",
+    "units": [
+      "50g",
+      "100g"
+    ],
+    "defaultPrice": {
+      "50g": 45,
+      "100g": 75
+    },
+    "available": true
+  },
+  {
+    "name": "Milk",
+    "category": "Dairy",
+    "imageUrl": "https://res.cloudinary.com/dj54dzzz6/image/upload/v1753769857/GroceryItems/drkyubgfmkrfypnd7hw5.webp",
+    "units": [
+      "500ml",
+      "1L"
+    ],
+    "defaultPrice": {
+      "500ml": 28,
+      "1L": 54
+    },
+    "available": true
+  },
+  {
+    "name": "Paneer",
+    "category": "Dairy",
+    "imageUrl": "https://res.cloudinary.com/dj54dzzz6/image/upload/v1753769858/GroceryItems/ciim7kkuapc9z8pk1gwf.webp",
+    "units": [
+      "250g",
+      "500g"
+    ],
+    "defaultPrice": {
+      "250g": 85,
+      "500g": 160
+    },
+    "available": true
+  },
+  {
+    "name": "Chips",
+    "category": "Mart",
+    "imageUrl": "https://res.cloudinary.com/dj54dzzz6/image/upload/v1753769862/GroceryItems/sh9fzpwhees4829pgy4w.webp",
+    "units": [
+      "30g",
+      "60g"
+    ],
+    "defaultPrice": {
+      "30g": 20,
+      "60g": 35
+    },
+    "available": true
+  },
+  {
+    "name": "Cold Drink",
+    "category": "Mart",
+    "imageUrl": "https://res.cloudinary.com/dj54dzzz6/image/upload/v1753769864/GroceryItems/gwbx2magdusnssm0tfjf.webp",
+    "units": [
+      "250ml",
+      "500ml"
+    ],
+    "defaultPrice": {
+      "250ml": 18,
+      "500ml": 30
+    },
+    "available": true
+  },
+  {
+    "name": "Tomato",
+    "category": "Vegetable Store",
+    "imageUrl": "https://res.cloudinary.com/dj54dzzz6/image/upload/v1753769865/GroceryItems/mg9vjvfifwdlp37k5qyz.webp",
+    "units": [
+      "500g",
+      "1kg"
+    ],
+    "defaultPrice": {
+      "500g": 18,
+      "1kg": 30
+    },
+    "available": true
+  },
+  {
+    "name": "Onion",
+    "category": "Vegetable Store",
+    "imageUrl": "https://res.cloudinary.com/dj54dzzz6/image/upload/v1753769869/GroceryItems/mvddtt2geb8jabaamqdp.jpg",
+    "units": [
+      "500g",
+      "1kg"
+    ],
+    "defaultPrice": {
+      "500g": 15,
+      "1kg": 25
+    },
+    "available": true
+  }
+]
